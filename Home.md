@@ -2,7 +2,7 @@ Python module for manipulating on the [COFF](http://en.wikipedia.org/wiki/COFF) 
 
 Why?
 
-To [easily](BasicSample.md) build your binary code (from x86 assembly without headers, IDA Pro, PE files) with other high level code.
+To [easily](BasicSample) build your binary code (from x86 assembly without headers, IDA Pro, PE files) with other high level code.
 
 Main features:
   * Build the COFF file from XML file.
